@@ -1,0 +1,40 @@
+.rgb{
+	color: rgb(100%, 40%, 10%);
+}
+	
+.rgba{
+	color: rgba(100%, 40%, 10%, .5);
+}
+
+.hsl{
+	color: hsl(370, 100%, 50%);
+}
+
+.hsla{
+	color: hsla(370, 100%, 50%, .5);
+}
+
+.fade-10 { color: rgba(100%, 40%, 10%, 1.0); }
+.fade-9  { color: rgba(100%, 40%, 10%, 0.9); }
+.fade-8  { color: rgba(100%, 40%, 10%, 0.8); }
+.fade-7  { color: rgba(100%, 40%, 10%, 0.7); }
+.fade-6  { color: rgba(100%, 40%, 10%, 0.6); }
+.fade-5  { color: rgba(100%, 40%, 10%, 0.5); }
+.fade-4  { color: rgba(100%, 40%, 10%, 0.4); }
+.fade-3  { color: rgba(100%, 40%, 10%, 0.3); }
+.fade-2  { color: rgba(100%, 40%, 10%, 0.2); }
+.fade-1  { color: rgba(100%, 40%, 10%, 0.1); }
+}
+
+.hsl-100 { color: hsl(370, 100%, 100%); }
+.hsl-90  { color: hsl(370, 100%, 90%); }
+.hsl-80  { color: hsl(370, 100%, 80%); }
+.hsl-70  { color: hsl(370, 100%, 70%); }
+.hsl-60  { color: hsl(370, 100%, 60%); }
+.hsl-50  { color: hsl(370, 100%, 50%); }
+.hsl-40  { color: hsl(370, 100%, 40%); }
+.hsl-30  { color: hsl(370, 100%, 30%); }
+.hsl-20  { color: hsl(370, 100%, 20%); }
+.hsl-10  { color: hsl(370, 100%, 10%); }
+.hsl-0   { color: hsl(370, 100%, 0%); }
+}
